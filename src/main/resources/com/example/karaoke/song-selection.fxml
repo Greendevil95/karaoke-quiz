@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.karaoke.controller.SongSelectionController"
+      spacing="20"
+      alignment="CENTER"
+      styleClass="song-selection">
+   <padding>
+      <Insets top="50" bottom="50" left="50" right="50"/>
+   </padding>
+   
+   <Label fx:id="teamLabel" text="Команда выбирает песню" styleClass="title-label"/>
+   <Label text="Выберите один из двух клипов:" styleClass="subtitle-label"/>
+   
+   <HBox spacing="40" alignment="CENTER" VBox.vgrow="ALWAYS" HBox.hgrow="ALWAYS">
+      <Button fx:id="video1Button" text="Клип 1" onAction="#onSelectVideo1" styleClass="video-button" HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+      <Button fx:id="video2Button" text="Клип 2" onAction="#onSelectVideo2" styleClass="video-button" HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+   </HBox>
+</VBox>

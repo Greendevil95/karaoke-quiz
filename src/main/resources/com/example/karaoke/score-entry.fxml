@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.karaoke.controller.ScoreEntryController"
+      spacing="24"
+      alignment="CENTER"
+      styleClass="video-player">
+   <padding>
+      <Insets top="40" bottom="40" left="40" right="40"/>
+   </padding>
+   <Label fx:id="teamLabel" text="Команда" styleClass="team-label"/>
+   <HBox spacing="20" alignment="CENTER">
+      <Label text="Очки:" styleClass="score-label"/>
+      <TextField fx:id="scoreField" promptText="Введите очки" prefWidth="150"/>
+      <Button text="Продолжить" onAction="#onContinue" styleClass="save-button"/>
+   </HBox>
+   <Button text="Назад" onAction="#onBack" styleClass="back-button"/>
+</VBox>

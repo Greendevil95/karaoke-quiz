@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.karaoke.controller.RoundIntroController"
+      spacing="40"
+      alignment="CENTER"
+      styleClass="round-intro">
+   <padding>
+      <Insets top="80" bottom="80" left="60" right="60"/>
+   </padding>
+   <Label fx:id="roundNameLabel" text="Название раунда" styleClass="round-intro-title" wrapText="true" maxWidth="Infinity"/>
+   <Button text="Продолжить" onAction="#onContinue" styleClass="continue-button"/>
+</VBox>

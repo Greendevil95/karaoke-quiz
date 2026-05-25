@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<ScrollPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.karaoke.controller.GameCreationController"
+            fitToWidth="true"
+            styleClass="game-creation-scroll"
+            VBox.vgrow="ALWAYS">
+   <VBox styleClass="game-creation" spacing="20">
+      <padding>
+         <Insets top="50" bottom="50" left="50" right="50"/>
+      </padding>
+      <Label fx:id="toastLabel" styleClass="toast-label" visible="false" managed="false"/>
+      <Label text="Создание игры" styleClass="title-label"/>
+      <HBox spacing="20" alignment="CENTER_LEFT">
+         <Label text="Название игры:" styleClass="admin-label"/>
+         <TextField fx:id="gameNameField" promptText="Введите название игры" HBox.hgrow="ALWAYS"/>
+      </HBox>
+      <Label text="Стартовый экран (необязательно)" styleClass="section-label"/>
+      <HBox spacing="30" alignment="CENTER_LEFT">
+         <VBox spacing="5">
+            <Label text="Изображение:" styleClass="admin-label"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+               <Button fx:id="startImageButton" text="Загрузить картинку" onAction="#onSelectStartImage" styleClass="round-form-small-button"/>
+               <Label fx:id="startImageLabel" text="Не выбрано" styleClass="admin-label"/>
+            </HBox>
+         </VBox>
+         <VBox spacing="5">
+            <Label text="Мелодия (зацикленная):" styleClass="admin-label"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+               <Button fx:id="startMusicButton" text="Загрузить мелодию" onAction="#onSelectStartMusic" styleClass="round-form-small-button"/>
+               <Label fx:id="startMusicLabel" text="Не выбрано" styleClass="admin-label"/>
+            </HBox>
+         </VBox>
+      </HBox>
+      <Label text="Раунды:" styleClass="section-label"/>
+      <VBox fx:id="roundsListPanel" spacing="10">
+         <VBox fx:id="roundsContainer" spacing="10"/>
+         <Button fx:id="addRoundButton" text="Добавить раунд" onAction="#onAddRound" styleClass="action-button"/>
+      </VBox>
+      <VBox fx:id="roundFormPanel" spacing="15" visible="false" managed="false" styleClass="round-form-panel">
+         <padding><Insets top="15" bottom="15" left="0" right="0"/></padding>
+         <Label text="Новый раунд" styleClass="section-label"/>
+         <Label text="Название раунда:" styleClass="admin-label"/>
+         <TextField fx:id="roundNameField" promptText="Введите название раунда" styleClass="round-form-field"/>
+         <Label text="Задания:" styleClass="admin-label"/>
+         <VBox fx:id="tasksFormContainer" spacing="12"/>
+         <Button text="Добавить задание" onAction="#onAddTask" styleClass="round-form-small-button"/>
+         <Label text="Видео клипы:" styleClass="admin-label"/>
+         <HBox spacing="20">
+            <VBox spacing="8" HBox.hgrow="ALWAYS">
+               <Label text="Клип 1" styleClass="admin-label"/>
+               <TextField fx:id="video1NameField" promptText="Название клипа"/>
+               <Button fx:id="video1SelectButton" text="Выбрать MP4" onAction="#onSelectRoundVideo1" styleClass="round-form-small-button"/>
+               <Label text="Текст песни для клипа 1 (слайды, из Word с форматированием)" styleClass="admin-label"/>
+               <VBox fx:id="lyricSlidesContainer1" spacing="8"/>
+               <Button text="Добавить слайд с текстом" onAction="#onAddLyricSlide1" styleClass="round-form-small-button"/>
+            </VBox>
+            <VBox spacing="8" HBox.hgrow="ALWAYS">
+               <Label text="Клип 2" styleClass="admin-label"/>
+               <TextField fx:id="video2NameField" promptText="Название клипа"/>
+               <Button fx:id="video2SelectButton" text="Выбрать MP4" onAction="#onSelectRoundVideo2" styleClass="round-form-small-button"/>
+               <Label text="Текст песни для клипа 2 (слайды, из Word с форматированием)" styleClass="admin-label"/>
+               <VBox fx:id="lyricSlidesContainer2" spacing="8"/>
+               <Button text="Добавить слайд с текстом" onAction="#onAddLyricSlide2" styleClass="round-form-small-button"/>
+            </VBox>
+         </HBox>
+         <HBox spacing="20" alignment="CENTER_LEFT">
+            <Button text="Сохранить раунд" onAction="#onSaveRound" styleClass="round-form-small-button"/>
+            <Button text="Отмена" onAction="#onCancelRound" styleClass="cancel-button"/>
+         </HBox>
+      </VBox>
+      <HBox spacing="20" alignment="CENTER_RIGHT">
+         <Button text="Назад" onAction="#onBack" styleClass="back-button"/>
+         <Button text="Сохранить игру" onAction="#onSaveGame" styleClass="save-button" fx:id="saveButton" disable="true"/>
+      </HBox>
+   </VBox>
+</ScrollPane>

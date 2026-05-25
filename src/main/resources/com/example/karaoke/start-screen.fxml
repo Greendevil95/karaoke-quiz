@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.karaoke.controller.StartScreenController"
+           styleClass="start-screen"
+           prefWidth="1200" prefHeight="800">
+   <ImageView fx:id="startImageView" fitWidth="1200" fitHeight="800" preserveRatio="false" pickOnBounds="true" visible="false" managed="false" StackPane.alignment="CENTER"/>
+   <VBox alignment="BOTTOM_CENTER" StackPane.alignment="BOTTOM_CENTER" styleClass="start-screen-overlay">
+      <padding><Insets bottom="80" left="40" right="40"/></padding>
+      <Label fx:id="startGameLabel" text="Начать игру" styleClass="start-game-glow-label"/>
+   </VBox>
+</StackPane>

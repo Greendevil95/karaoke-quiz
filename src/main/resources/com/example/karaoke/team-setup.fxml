@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.karaoke.controller.TeamSetupController"
+      spacing="20"
+      styleClass="team-setup">
+   <padding>
+      <Insets top="50" bottom="50" left="50" right="50"/>
+   </padding>
+
+   <Label text="Настройка команд" styleClass="title-label"/>
+
+   <HBox spacing="15" alignment="CENTER_LEFT" prefHeight="40">
+      <TextField fx:id="teamNameField" promptText="Название команды" HBox.hgrow="ALWAYS" prefHeight="40"/>
+      <Button fx:id="colorPickerToggle" prefWidth="40" prefHeight="40" onAction="#onToggleColorPalette" styleClass="color-preview-button"/>
+      <Button text="Добавить команду" onAction="#onAddTeam" styleClass="team-add-button" prefHeight="40"/>
+   </HBox>
+
+   <VBox fx:id="editPanel" spacing="10" visible="false" managed="false">
+      <HBox spacing="10" alignment="CENTER_LEFT">
+         <Label text="Редактировать команду:"/>
+         <TextField fx:id="editNameField" promptText="Название" prefWidth="200"/>
+         <Button text="Сохранить" onAction="#onSaveEditTeam" styleClass="save-button"/>
+         <Button text="Отмена" onAction="#onCancelEdit" styleClass="cancel-button"/>
+      </HBox>
+   </VBox>
+
+   <HBox>
+      <Region HBox.hgrow="ALWAYS"/>
+      <VBox fx:id="colorPaletteBox" spacing="6" visible="false" managed="false">
+         <padding>
+            <Insets top="0" bottom="0" left="0" right="0"/>
+         </padding>
+      </VBox>
+   </HBox>
+
+   <VBox fx:id="deleteConfirmBox" spacing="10" visible="false" managed="false" styleClass="delete-confirm-panel">
+      <HBox spacing="15" alignment="CENTER_LEFT">
+         <Label fx:id="deleteConfirmLabel" text="Удалить команду?"/>
+         <Button text="Да" onAction="#onConfirmDeleteTeam" styleClass="save-button"/>
+         <Button text="Нет" onAction="#onCancelDeleteTeam" styleClass="cancel-button"/>
+      </HBox>
+   </VBox>
+   <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS">
+      <VBox fx:id="teamsContainer" spacing="10"/>
+   </ScrollPane>
+
+   <HBox spacing="20" alignment="CENTER_RIGHT">
+      <Button text="Назад" onAction="#onBack" styleClass="back-button"/>
+      <Button text="Далее" onAction="#onNext" styleClass="next-button" disable="true" fx:id="nextButton"/>
+   </HBox>
+</VBox>

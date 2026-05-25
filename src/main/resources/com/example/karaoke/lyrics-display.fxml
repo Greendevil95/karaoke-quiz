@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.web.WebView?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.karaoke.controller.LyricsDisplayController"
+      spacing="20"
+      alignment="CENTER"
+      styleClass="lyrics-display">
+   <padding>
+      <Insets top="50" bottom="50" left="50" right="50"/>
+   </padding>
+   <WebView fx:id="lyricsWebView" VBox.vgrow="ALWAYS" minHeight="300" prefHeight="400"/>
+   <HBox spacing="20" alignment="CENTER">
+      <Button text="Продолжить" onAction="#onContinue" styleClass="continue-button"/>
+   </HBox>
+</VBox>

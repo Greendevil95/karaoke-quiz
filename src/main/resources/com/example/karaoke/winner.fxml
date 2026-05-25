@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.karaoke.controller.WinnerController"
+           styleClass="winner"
+           fx:id="root">
+
+   <!-- Основной контент -->
+   <VBox spacing="30" alignment="CENTER">
+      <padding>
+         <Insets top="100" bottom="100" left="100" right="100"/>
+      </padding>
+
+      <Label text="🎉 ПОЗДРАВЛЯЕМ! 🎉" styleClass="congratulations-label"/>
+      <Label fx:id="winnerLabel" text="Победитель" styleClass="winner-label"/>
+      <VBox fx:id="finalScoresContainer" spacing="15" alignment="CENTER"/>
+      <Button text="В главное меню" onAction="#onBackToMenu" styleClass="main-button"/>
+   </VBox>
+
+   <!-- Салют поверх всего -->
+   <Canvas fx:id="fireworksCanvas"
+           width="800"
+           height="600"
+           mouseTransparent="true"/>
+
+</StackPane>

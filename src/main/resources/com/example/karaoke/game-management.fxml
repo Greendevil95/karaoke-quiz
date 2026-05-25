@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.karaoke.controller.GameManagementController"
+      spacing="20"
+      styleClass="game-selection">
+   <padding>
+      <Insets top="50" bottom="50" left="50" right="50"/>
+   </padding>
+   
+   <Label text="Управление играми" styleClass="title-label"/>
+   
+   <ListView fx:id="gamesListView" VBox.vgrow="ALWAYS" styleClass="games-list-view"/>
+   
+   <HBox spacing="20" alignment="CENTER_RIGHT">
+      <Button text="Назад" onAction="#onBack" styleClass="back-button"/>
+   </HBox>
+</VBox>

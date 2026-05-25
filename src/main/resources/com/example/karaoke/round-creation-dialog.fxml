@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.karaoke.controller.RoundCreationDialogController"
+      spacing="15"
+      prefWidth="600"
+      prefHeight="700">
+   <padding>
+      <Insets top="20" bottom="20" left="20" right="20"/>
+   </padding>
+   
+   <Label text="Создание раунда" styleClass="title-label"/>
+   
+   <Label text="Название раунда:" styleClass="admin-label"/>
+   <TextField fx:id="roundNameField" promptText="Введите название раунда" styleClass="round-form-field"/>
+   
+   <Label text="Описание задания:" styleClass="admin-label"/>
+   <TextArea fx:id="descriptionField" promptText="Введите описание задания" prefRowCount="4" wrapText="true" styleClass="round-form-description"/>
+   
+   <Label text="Тип задания:" styleClass="admin-label"/>
+   <RadioButton text="Текст" fx:id="textRadio" selected="true"/>
+   <RadioButton text="Изображение" fx:id="imageRadio"/>
+   
+   <VBox fx:id="imageTaskContainer" spacing="10" visible="false" managed="false">
+      <Label text="Изображение задания:" styleClass="admin-label"/>
+      <HBox spacing="10">
+         <Button text="Выбрать изображение" onAction="#onSelectImage"/>
+         <Label fx:id="imagePathLabel" text="Не выбрано"/>
+      </HBox>
+   </VBox>
+   
+   <Label text="Видео клипы:" styleClass="admin-label"/>
+   <HBox spacing="10">
+      <VBox spacing="5" HBox.hgrow="ALWAYS">
+         <Label text="Название клипа:" styleClass="admin-label"/>
+         <TextField fx:id="video1NameField" promptText="Название клипа"/>
+         <Button fx:id="video1SelectButton" text="Выбрать MP4" onAction="#onSelectVideo1" styleClass="round-form-small-button"/>
+      </VBox>
+      <VBox spacing="5" HBox.hgrow="ALWAYS">
+         <Label text="Название клипа:" styleClass="admin-label"/>
+         <TextField fx:id="video2NameField" promptText="Название клипа"/>
+         <Button fx:id="video2SelectButton" text="Выбрать MP4" onAction="#onSelectVideo2" styleClass="round-form-small-button"/>
+      </VBox>
+   </HBox>
+   
+   <HBox spacing="20" alignment="CENTER_RIGHT">
+      <Button text="Отмена" onAction="#onCancel" styleClass="cancel-button"/>
+      <Button text="Сохранить" onAction="#onSave" styleClass="round-form-small-button"/>
+   </HBox>
+</VBox>

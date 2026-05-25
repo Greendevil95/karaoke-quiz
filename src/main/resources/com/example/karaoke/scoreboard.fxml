@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.karaoke.controller.ScoreboardController"
+      spacing="20"
+      styleClass="scoreboard">
+   <padding>
+      <Insets top="50" bottom="50" left="50" right="50"/>
+   </padding>
+   
+   <Label fx:id="titleLabel" text="Промежуточные очки" styleClass="title-label"/>
+   
+   <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS">
+      <VBox fx:id="scoresContainer" spacing="10"/>
+   </ScrollPane>
+   
+   <HBox spacing="20" alignment="CENTER">
+      <Button text="Назад" onAction="#onBack" styleClass="back-button"/>
+      <Button text="Изменить очки" onAction="#onEditScores" styleClass="edit-button"/>
+      <Button fx:id="nextButton" text="Следующий раунд" onAction="#onNextRound" styleClass="next-button"/>
+      <Button fx:id="finishButton" text="Завершить игру" onAction="#onFinishGame" styleClass="finish-button" visible="false"/>
+   </HBox>
+</VBox>

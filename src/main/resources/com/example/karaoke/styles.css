@@ -1,0 +1,788 @@
+/* ===== ТЁМНАЯ ТЕМА — структура как в светлой, цвета тёмные ===== */
+.root {
+    -fx-background-color: #1e1f24;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 16px;
+    -fx-text-fill: #e6e6e6;
+}
+
+.label {
+    -fx-text-fill: #e6e6e6;
+}
+
+/* Главное меню */
+.main-menu {
+    -fx-background-color: #1e1f24;
+    -fx-alignment: center;
+}
+
+.main-button {
+    -fx-font-size: 32px;
+    -fx-padding: 30 60;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 15;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);
+}
+
+.main-button:hover {
+    -fx-background-color: #57B8DD;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.main-button:pressed {
+    -fx-background-color: #2F8FB3;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* Заголовки */
+.title-label {
+    -fx-font-size: 36px;
+    -fx-text-fill: #e6e6e6;
+    -fx-font-weight: bold;
+    -fx-stroke: #1e1f24;
+    -fx-stroke-width: 1.5px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 5, 0, 0, 2);
+}
+
+.subtitle-label {
+    -fx-font-size: 24px;
+    -fx-text-fill: #e6e6e6;
+    -fx-stroke: #1e1f24;
+    -fx-stroke-width: 1px;
+}
+
+.section-label {
+    -fx-font-size: 28px;
+    -fx-text-fill: #e6e6e6;
+    -fx-font-weight: bold;
+    -fx-stroke: #1e1f24;
+    -fx-stroke-width: 1.5px;
+}
+
+/* Кнопки действий */
+.action-button {
+    -fx-font-size: 20px;
+    -fx-padding: 15 30;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3);
+}
+
+.action-button:hover {
+    -fx-background-color: #57B8DD;
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.action-button:pressed {
+    -fx-background-color: #2F8FB3;
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+/* Кнопки навигации */
+.back-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #b0b0b0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.back-button:hover {
+    -fx-background-color: #999999;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.next-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.next-button:hover {
+    -fx-background-color: #57B8DD;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.save-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.save-button:hover {
+    -fx-background-color: #57B8DD;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.cancel-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #b0b0b0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.cancel-button:hover {
+    -fx-background-color: #999999;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Кнопки формы раунда */
+.round-form-small-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.round-form-small-button:hover {
+    -fx-background-color: #57B8DD;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.round-form-field {
+    -fx-font-size: 20px;
+}
+
+.round-form-description {
+    -fx-font-size: 20px;
+}
+
+/* Раунд — название и описание крупно */
+.round-title {
+    -fx-font-size: 56px;
+    -fx-text-fill: #e6e6e6;
+    -fx-font-weight: bold;
+    -fx-stroke: #1e1f24;
+    -fx-stroke-width: 1.5px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 8, 0, 0, 3);
+    -fx-wrap-text: true;
+}
+
+/* Отдельный экран — название раунда по центру крупно */
+.round-intro {
+    -fx-alignment: center;
+}
+
+.round-intro-title {
+    -fx-font-size: 72px;
+    -fx-text-fill: #e6e6e6;
+    -fx-font-weight: bold;
+    -fx-stroke: #1e1f24;
+    -fx-stroke-width: 2px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 4);
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+}
+
+/* Первый слайд раунда — только название крупно по центру */
+.lyrics-display .web-view {
+    -fx-background-color: transparent;
+}
+
+.round-name-slide-title {
+    -fx-font-size: 64px;
+    -fx-text-fill: #e6e6e6;
+    -fx-font-weight: bold;
+    -fx-stroke: #1e1f24;
+    -fx-stroke-width: 2px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 4);
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+    -fx-alignment: center;
+    -fx-max-width: Infinity;
+}
+
+.description-text {
+    -fx-font-size: 32px;
+    -fx-text-fill: #e6e6e6;
+    -fx-stroke: #1e1f24;
+    -fx-stroke-width: 1px;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+}
+
+/* Видео плеер / ввод очков — фон как у остальных экранов темы */
+.video-player {
+    -fx-background-color: transparent;
+}
+
+.team-label {
+    -fx-font-size: 32px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-stroke: #000000;
+    -fx-stroke-width: 1.5px;
+}
+
+.control-button {
+    -fx-font-size: 24px;
+    -fx-padding: 10 15;
+    -fx-background-color: #555555;
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.control-button:hover {
+    -fx-background-color: #444444;
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.score-label {
+    -fx-font-size: 24px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-stroke: #000000;
+    -fx-stroke-width: 1px;
+}
+
+.exit-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.exit-button:hover {
+    -fx-background-color: #57B8DD;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Карточки выбора клипа: заливка и тень — приглушённый цвет команды (задаётся из кода), надпись белая */
+.video-button {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-padding: 60 50;
+    -fx-min-width: 280px;
+    -fx-min-height: 308px;
+    -fx-pref-width: 320px;
+    -fx-pref-height: 336px;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 12, 0, 0, 0);
+}
+
+.video-button:hover {
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.video-button:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.video-button:disabled {
+    -fx-opacity: 0.7;
+}
+
+/* Стартовый экран игры */
+.start-screen {
+    -fx-background-color: #1a1b20;
+}
+
+/* Когда есть картинка — не перекрываем её фоном из CSS */
+.start-screen.start-screen-with-image {
+    -fx-background-color: transparent;
+}
+
+.start-screen-overlay {
+    -fx-background-color: transparent;
+}
+
+.start-game-glow-label {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(200, 220, 255, 0.9), 25, 0.5, 0, 0);
+}
+
+.start-game-glow-button {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-padding: 25 60;
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #6c7a89;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25;
+    -fx-background-radius: 25;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(200, 220, 255, 0.8), 25, 0.5, 0, 0);
+}
+
+.start-game-glow-button:hover {
+    -fx-text-fill: #e0e8ff;
+    -fx-border-color: #8b9caa;
+    -fx-effect: dropshadow(gaussian, rgba(220, 235, 255, 0.95), 35, 0.6, 0, 0);
+}
+
+.start-game-glow-button:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.winner {
+    -fx-background-color: #1e1f24;
+}
+
+.winner .congratulations-label,
+.winner .winner-label {
+    -fx-text-fill: #e6e6e6;
+    -fx-stroke: #1e1f24;
+}
+
+.congratulations-label {
+    -fx-font-size: 56px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-stroke: #000000;
+    -fx-stroke-width: 2px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 10, 0, 0, 5);
+}
+
+.winner-label {
+    -fx-font-size: 48px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-stroke: #000000;
+    -fx-stroke-width: 1.5px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 8, 0, 0, 4);
+}
+
+/* Таблица очков */
+.scoreboard {
+    -fx-background-color: #2c3e50;
+}
+
+.edit-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.edit-button:hover {
+    -fx-background-color: #57B8DD;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.finish-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.finish-button:hover {
+    -fx-background-color: #57B8DD;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.exit-app-button {
+    -fx-font-size: 26px;
+    -fx-padding: 30 60;
+    -fx-background-color: #e53935;
+    -fx-text-fill: white;
+    -fx-background-radius: 15;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 5);
+}
+
+.exit-app-button:hover {
+    -fx-background-color: #c62828;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.exit-app-button:pressed {
+    -fx-background-color: #b71c1c;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* Поля ввода */
+.text-field, .text-area {
+    -fx-background-color: #34495e;
+    -fx-text-fill: #e6e6e6;
+    -fx-border-color: #4a5568;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 10;
+    -fx-control-inner-background: #34495e;
+}
+
+.text-area .content {
+    -fx-background-color: #34495e;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #3AA6D0;
+    -fx-border-width: 2;
+}
+
+/* Скролл панели */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: #4a5568;
+}
+
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #5a6578;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:vertical .thumb:hover,
+.scroll-bar:horizontal .thumb:hover {
+    -fx-background-color: #6a7588;
+}
+
+/* Радио кнопки */
+.radio-button {
+    -fx-text-fill: #e6e6e6;
+    -fx-font-size: 16px;
+}
+
+.radio-button .radio {
+    -fx-background-color: #34495e;
+    -fx-border-color: #4a5568;
+    -fx-border-radius: 10;
+}
+
+.radio-button:selected .radio {
+    -fx-background-color: #3AA6D0;
+    -fx-border-color: #3AA6D0;
+}
+
+.color-preview-button {
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.color-picker {
+    -fx-background-color: #34495e;
+    -fx-text-fill: #e6e6e6;
+}
+
+.theme-switch-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #ecf0f1;
+}
+
+/* Управление играми */
+.game-management {
+    -fx-background-color: #2c3e50;
+}
+
+.toast-label {
+    -fx-font-size: 18px;
+    -fx-text-fill: white;
+    -fx-background-color: #3AA6D0;
+    -fx-background-radius: 8;
+    -fx-padding: 12 24;
+    -fx-stroke: #1e1f24;
+    -fx-stroke-width: 1px;
+}
+
+.round-form-panel {
+    -fx-background-color: rgba(0,0,0,0.2);
+    -fx-background-radius: 8;
+}
+
+.admin-label {
+    -fx-font-size: 18px;
+}
+
+.games-list-view {
+    -fx-background-color: #2c3e50;
+    -fx-border-color: #4a5568;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.games-list-view .list-cell {
+    -fx-background-color: #34495e;
+    -fx-text-fill: #e6e6e6;
+    -fx-padding: 12 15;
+}
+
+.games-list-view .list-cell:odd {
+    -fx-background-color: #3d566e;
+}
+
+.games-list-view .list-cell:selected {
+    -fx-background-color: #3AA6D0;
+}
+
+.game-list-cell {
+    -fx-background-color: transparent;
+}
+
+.game-name-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e6e6e6;
+}
+
+.game-rounds-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #bdc3c7;
+}
+
+.select-game-button {
+    -fx-font-size: 16px;
+    -fx-padding: 10 24;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.select-game-button:hover {
+    -fx-background-color: #57B8DD;
+}
+
+.delete-confirm-panel {
+    -fx-background-color: rgba(0,0,0,0.2);
+    -fx-padding: 10;
+    -fx-background-radius: 8;
+}
+
+.continue-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.continue-button:hover {
+    -fx-background-color: #57B8DD;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.task-content-block {
+    -fx-pref-width: 800px;
+    -fx-max-width: 800px;
+}
+
+.task-content-text {
+    -fx-font-size: 36px;
+    -fx-text-fill: #e6e6e6;
+    -fx-text-alignment: left;
+    -fx-padding: 20;
+    -fx-wrap-text: true;
+}
+
+.team-setup .scroll-pane {
+    -fx-background-color: #2c3e50;
+    -fx-background-radius: 8;
+}
+
+.team-setup .scroll-pane .viewport {
+    -fx-background-color: #2c3e50;
+}
+
+.team-setup-team-row {
+    -fx-background-color: #34495e;
+    -fx-padding: 12 15;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #4a5568;
+    -fx-border-width: 1;
+}
+
+.team-setup-team-row .label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.team-add-button {
+    -fx-font-size: 16px;
+    -fx-padding: 10 24;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.team-add-button:hover {
+    -fx-background-color: #57B8DD;
+}
+
+.team-edit-button {
+    -fx-font-size: 14px;
+    -fx-padding: 8 16;
+    -fx-background-color: #3AA6D0;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.team-edit-button:hover {
+    -fx-background-color: #57B8DD;
+}
+
+.team-delete-button {
+    -fx-font-size: 14px;
+    -fx-padding: 8 16;
+    -fx-background-color: #e53935;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.team-delete-button:hover {
+    -fx-background-color: #c62828;
+}
+
+.game-delete-button {
+    -fx-font-size: 18px;
+    -fx-padding: 12 25;
+    -fx-background-color: #e53935;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.game-delete-button:hover {
+    -fx-background-color: #c62828;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Переключатель темы — пилюля */
+.theme-toggle {
+    -fx-min-width: 110px;
+    -fx-pref-width: 110px;
+    -fx-min-height: 36px;
+    -fx-pref-height: 36px;
+    -fx-max-height: 36px;
+    -fx-padding: 0;
+    -fx-background-color: #bdc3c7, #ecf0f1;
+    -fx-background-insets: 0, 2 38 2 2;
+    -fx-background-radius: 18 18 18 18, 16 16 16 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 4, 0, 0, 2);
+    -fx-cursor: hand;
+    -fx-content-display: graphic-only;
+}
+
+.theme-toggle:selected {
+    -fx-background-color: #2d2d2d, #2d2d2d, #4a4a4a;
+    -fx-background-insets: 0, 0 38 0 0, 2 2 2 38;
+    -fx-background-radius: 18 18 18 18, 18 0 0 18, 16 16 16 16;
+}
+
+.theme-toggle .ikonli-font-icon {
+    -fx-icon-color: inherit;
+}
+
+.theme-toggle .sun-icon {
+    -fx-translate-x: 10px;
+}
+
+.theme-toggle .moon-icon {
+    -fx-translate-x: -10px;
+}
+
+/* Header — тот же фон, что и основной экран */
+.tool-bar {
+    -fx-background-color: #24262c;
+    -fx-padding: 8;
+}
+
+.app-header {
+    -fx-background-color: #1e1f24;
+}
+
+.app-header .header-menu-button {
+    -fx-background-color: transparent;
+    -fx-padding: 2 6;
+    -fx-font-size: 16px;
+    -fx-text-fill: white;
+}
+
+.app-header .header-menu-button:hover {
+    -fx-background-color: #3d566e;
+    -fx-background-radius: 4;
+}
+
+.app-header .header-menu-button .arrow-button {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.app-header .header-menu-button .arrow {
+    -fx-background-color: transparent;
+    -fx-scale-x: 0;
+    -fx-scale-y: 0;
+}
+
+/* Контекстное меню */
+.context-menu {
+    -fx-background-color: #2a2c33;
+    -fx-background-radius: 12;
+    -fx-padding: 8;
+    -fx-border-color: #3AA6D0;
+    -fx-border-radius: 12;
+}
+
+.menu-item {
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+}
+
+.menu-item .label {
+    -fx-text-fill: #e6e6e6;
+    -fx-font-size: 15px;
+}
+
+.menu-item:focused {
+    -fx-background-color: #3AA6D0;
+}

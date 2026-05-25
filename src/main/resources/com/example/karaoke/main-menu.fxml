@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.karaoke.controller.MainMenuController"
+      alignment="CENTER" spacing="40"
+      styleClass="main-menu"
+      fx:id="root">
+   <padding>
+      <Insets top="100" bottom="100" left="100" right="100"/>
+   </padding>
+
+   <HBox alignment="TOP_RIGHT" spacing="10" VBox.vgrow="NEVER">
+      <Region HBox.hgrow="ALWAYS"/>
+      <VBox alignment="CENTER_RIGHT" spacing="6" styleClass="theme-switch-box">
+         <Label fx:id="themeLabel" styleClass="theme-switch-label"/>
+         <ToggleButton fx:id="themeToggle" onAction="#onToggleTheme" styleClass="theme-toggle"/>
+      </VBox>
+   </HBox>
+
+   <VBox fx:id="startButtonsBox" spacing="15" alignment="CENTER">
+      <Button fx:id="startGameButton" text="Начать игру" onAction="#onStartGame" styleClass="main-button"/>
+      <Button fx:id="continueGameButton" text="Продолжить игру" onAction="#onContinueGame" styleClass="main-button" visible="false"/>
+   </VBox>
+   <Button text="Создать игру" onAction="#onCreateGame" styleClass="main-button"/>
+   <Button text="Управление играми" onAction="#onManageGames" styleClass="main-button"/>
+   <Button text="Выход" onAction="#onExit" styleClass="exit-app-button"/>
+</VBox>
